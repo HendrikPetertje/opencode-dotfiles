@@ -145,7 +145,12 @@
     {
       "package": "./configured-plugins/opencode-stt",
       "options": {
-        "model": "github-copilot/claude-haiku-5.5"
+        "model": "github-copilot/claude-haiku-5.5",
+        "language": "en-US",
+        "chunkMs": 1120,
+        "review": true,
+        "reviewWindow": 2,
+        "enterSends": true
       }
     },
     // Sessions dashboard modal, opened with /dashboard. See configured-plugins/agent-dashboard/README.md.
