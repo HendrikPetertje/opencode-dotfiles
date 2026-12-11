@@ -173,6 +173,14 @@ would load a second, unconfigured copy).
 |--------|--------------|
 | `memory-ticker` | Registers the `memory` MCP server (option `globalPath`: where global memory lives, `~/.config/.aim`) and adds a footer widget with entity/observation/relation counts for global and project memory. Click a segment, or `<leader>k` / `<leader>shift+k`, to browse the memories. |
 | `auto-mode` | Claude Code style auto mode: a reviewer model (`github-copilot/claude-haiku-5.5`) approves, denies or asks on each permission check, so you're only asked when it matters. Sidebar list of decisions with reviewer cost, a decisions/settings modal (`<leader>d`, `/auto-mode`), vigilance after a deny, dotfiles never read without review. See `configured-plugins/auto-mode/README.md`; agents working on it should read its `OUTLINE.md` first. |
+| `sandbox-mode` | Runs the agent's shell commands in an OS sandbox (Seatbelt on macOS, bubblewrap on Linux), opt-in per project: network allow/block lists with an "ask" popup, project-only writes, a private home, forwarded env and PATH rules, a config lock. Footer cube / header button, settings modal (`<leader>o`, `/sandbox`). See `configured-plugins/sandbox-mode/README.md`; agents read its `OUTLINE.md` first. |
+| `opencode-stt` | Live speech-to-text: record (`ctrl+r`), a local Nemotron engine on the server writes your words into the prompt while you speak, an optional reviewer model fixes them. Shared settings, recordings and cost for the terminal and desktop app. See `configured-plugins/opencode-stt/README.md`; agents read its `OUTLINE.md` first. |
+
+Besides the terminal part, `memory-ticker`, `auto-mode`, `sandbox-mode` and `opencode-stt` also have a part for
+OpenCode Desktop (`gui.tsx`, built once into `dist/`, see each README). `cli.json` is not read by the desktop app, so
+the `<leader>` keys work there through the plugins themselves: `ctrl+o` is the leader chord (plugin option `leader`),
+and each plugin keeps its terminal keys (`<leader>d` auto mode, `<leader>o` sandbox, `<leader>k` / `<leader>shift+k`
+memory, `ctrl+r` record, `<leader>v` voice).
 
 auto-mode reads extra reviewer rules from `AUTO_MODE_INSTRUCTIONS.md` in this
 folder (global) or a project's `.opencode/` (per project). Its decision log and
