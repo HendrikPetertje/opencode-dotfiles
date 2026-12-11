@@ -141,7 +141,7 @@
         "includeAgentsMd": false
       }
     },
-    // Speech-to-text: record, transcribe locally with whisper, clean up with a model from your providers. See configured-plugins/opencode-stt/README.md.
+    // Live speech-to-text: record, local Nemotron writes into the prompt while you speak, optional review with a model from your providers. See configured-plugins/opencode-stt/README.md.
     {
       "package": "./configured-plugins/opencode-stt",
       "options": {
