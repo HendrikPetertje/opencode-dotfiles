@@ -138,7 +138,9 @@
       "options": {
         "model": "github-copilot/claude-haiku-5.5",
         "memoryDir": "~/.config/.aim",
-        "includeAgentsMd": false
+        "includeAgentsMd": false,
+        // Start with phone notifications on and toasts off; change them in the auto-mode settings or with /am notify.
+        "notify": { "push": true, "toast": false }
       }
     },
     // Live speech-to-text: record, local Nemotron writes into the prompt while you speak, optional review with a model from your providers. See configured-plugins/opencode-stt/README.md.
@@ -156,7 +158,9 @@
     // Sessions dashboard modal, opened with /dashboard. See configured-plugins/agent-dashboard/README.md.
     {
       "package": "./configured-plugins/agent-dashboard"
-    }
+    },
+    // Encrypted iOS notifications (session finished / needs input). Added by the OpenCode iOS app setup.
+    "opencode-mobile-notifications"
   ],
   "mcp": {
     "servers": {
