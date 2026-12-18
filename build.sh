@@ -28,13 +28,13 @@ git submodule foreach --quiet '
   has_deps=$(jq -e "(.dependencies // {}) | length > 0" package.json >/dev/null && echo 1 || true)
   if [ -n "$has_build" ] || [ -n "$has_deps" ]; then
     echo "$sm_path: installing dependencies"
-    npm_flags="--silent --no-fund --no-audit --legacy-peer-deps"
-    [ -n "$has_build" ] || npm_flags="$npm_flags --omit=dev"
-    if [ -f package-lock.json ]; then npm ci $npm_flags; else npm install $npm_flags; fi
+    bun_flags="--silent --omit=peer"
+    [ -n "$has_build" ] || bun_flags="$bun_flags --production"
+    if [ -f bun.lock ]; then bun install --frozen-lockfile $bun_flags; else bun install $bun_flags; fi
   fi
   if [ -n "$has_build" ]; then
     echo "$sm_path: building"
-    npm run --silent build
+    bun run --silent build
   fi
   if [ -x scripts/install-skills.sh ]; then
     ./scripts/install-skills.sh || echo "$sm_path: some skills were not linked"

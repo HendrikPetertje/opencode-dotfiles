@@ -140,7 +140,10 @@
         "memoryDir": "~/.config/.aim",
         "includeAgentsMd": false,
         // Start with phone notifications on and toasts off; change them in the auto-mode settings or with /am notify.
-        "notify": { "push": true, "toast": false }
+        "notify": {
+          "push": true,
+          "toast": false
+        }
       }
     },
     // Live speech-to-text: record, local Nemotron writes into the prompt while you speak, optional review with a model from your providers. See configured-plugins/opencode-stt/README.md.
