@@ -121,6 +121,7 @@
     {
       "package": "./configured-plugins/memory-ticker",
       "options": {
+        "iconOnly": true,
         "globalPath": "~/.config/.aim"
       }
     },
@@ -129,6 +130,7 @@
       "package": "./configured-plugins/sandbox-mode",
       "options": {
         // Machine-specific options (credentialPaths, homeLinks) live in a git-ignored file next to this one.
+        "iconOnly": true,
         "extends": "./sandbox-mode.jsonc"
       }
     },
@@ -136,6 +138,7 @@
     {
       "package": "./configured-plugins/auto-mode",
       "options": {
+        "iconOnly": true,
         "model": "github-copilot/claude-haiku-5.5",
         "memoryDir": "~/.config/.aim",
         "includeAgentsMd": false,
@@ -150,6 +153,7 @@
     {
       "package": "./configured-plugins/opencode-stt",
       "options": {
+        "iconOnly": true,
         "model": "github-copilot/claude-haiku-5.5",
         "language": "en-US",
         "chunkMs": 1120,

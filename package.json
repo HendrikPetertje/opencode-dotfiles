@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@opencode/plugin": "2.5.1"
+    "@opencode/plugin": "2.6.4"
   },
   "allowScripts": {
     "msgpackr-extract": true
