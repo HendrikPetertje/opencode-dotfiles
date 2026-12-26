@@ -142,6 +142,7 @@
         "model": "github-copilot/claude-haiku-5.5",
         "memoryDir": "~/.config/.aim",
         "includeAgentsMd": false,
+        "review": "auto",
         // Start with phone notifications on and toasts off; change them in the auto-mode settings or with /am notify.
         "notify": {
           "push": true,
