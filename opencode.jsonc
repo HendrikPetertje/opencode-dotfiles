@@ -162,10 +162,6 @@
         "enterSends": true
       }
     },
-    // Sessions dashboard modal, opened with /dashboard. See configured-plugins/agent-dashboard/README.md.
-    {
-      "package": "./configured-plugins/agent-dashboard"
-    },
     // Encrypted iOS notifications (session finished / needs input). Added by the OpenCode iOS app setup.
     "opencode-mobile-notifications"
   ],
