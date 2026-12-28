@@ -27,6 +27,7 @@
   },
   "animations": true,
   "plugins": [
+    "./configured-plugins/automations-tui",
     {
       "package": "./configured-plugins/opencode-vim",
       "options": {
