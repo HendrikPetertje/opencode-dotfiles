@@ -119,6 +119,7 @@
     "opencode-kiro@0.5.2",
     // Memory MCP + footer widget. `globalPath` is where global .aim memory lives (default ~/.aim).
     {
+      // "package": "@hendrikpeter/opencode-memory-ticker",
       "package": "./configured-plugins/memory-ticker",
       "options": {
         "iconOnly": true,
@@ -127,6 +128,7 @@
     },
     // Opt-in OS sandbox for the agent's shell, per project. See configured-plugins/sandbox-mode/README.md.
     {
+      // "package": "@hendrikpeter/opencode-sandboxmode",
       "package": "./configured-plugins/sandbox-mode",
       "options": {
         // Machine-specific options (credentialPaths, homeLinks) live in a git-ignored file next to this one.
@@ -136,6 +138,7 @@
     },
     // Claude Code style auto mode: a reviewer model approves/denies permission checks. See configured-plugins/auto-mode/README.md.
     {
+      // "package": "@hendrikpeter/opencode-automode",
       "package": "./configured-plugins/auto-mode",
       "options": {
         "iconOnly": true,
@@ -152,6 +155,7 @@
     },
     // Live speech-to-text: record, local Nemotron writes into the prompt while you speak, optional review with a model from your providers. See configured-plugins/opencode-stt/README.md.
     {
+      // "package": "@hendrikpeter/opencode-stt",
       "package": "./configured-plugins/opencode-stt",
       "options": {
         "iconOnly": true,
